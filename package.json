@@ -1,0 +1,13 @@
+﻿{
+  "name": "godwish-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Software Engineering Portfolio for Godwish G H",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["portfolio", "java", "sql", "software-engineer", "developer"],
+  "author": "Godwish G H <godwishktr07@gmail.com>",
+  "license": "MIT"
+}
